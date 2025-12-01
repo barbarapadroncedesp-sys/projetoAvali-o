@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito::ital,wght@o,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto::ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Yellowtail&display=swap');
+
+
+@import url();
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+list-style: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Roboto',sans-serif;
+    color: #1c1c1c;
+}
+
+h1, h2, h3{
+    font-family: 'Asap', sans-serif;
+    color: #c5b20b;
+    text-align: center;
+    padding-top: 4%;
+    background-color: red;
+}
+
+p{
+    text-indent: 1.8rem;
+    background-color: red;
+}
+
+header{
+    height: 100vh;
+}
+
+header nav{
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    position: fixed;
+    width: 100%;
+}
+
+nav #logo{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+nav #logo img{
+    width: 100%;
+
+}
+
+nav ul{
+    background-color: black;
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav ul li a{
+    color: aliceblue;
+    font-weight: 500;
+    text-shadow: 1px 1px 4px #000;
+}
+
+nav ul li a:hover{
+    border-bottom: 1px solid;
+    color: #6541da;
+    transition: all .8s;
+}
+
+.close, .hamburguer{
+    color: #ffffff;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: none;
+}
+
+/*TELAS MENORES menu*/
+@media (max-width:769) {
+    .hamburguer{
+        display: block;
+    }
+    
+}
+
+ul{
+    background-color: #19197079;
+    position: absolute;
+    top:0;
+    height: 100vh;
+    width: 40vw !important; 
+    flex-direction: column;
+    justify-content: space-around !important;
+}
+
+
